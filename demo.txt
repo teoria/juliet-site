@@ -19,11 +19,11 @@ https://archive.org/download/Sintel/sintel-2048-stereo.mp4
 #EXTINF:-1 tvg-logo="https://archive.org/services/img/Tears-of-Steel" group-title="Blender Open Movies",Tears of Steel (2012)
 https://archive.org/download/Tears-of-Steel/tears_of_steel_720p.mp4
 #
-# Series: Juliet files an entry under Series when its URL has "/series/"; the #/series/
-# fragment says so without changing the file that is downloaded.
+# Caminandes episodes, filed under Movies: in Juliet 1.0.x an M3U entry under Series
+# opens an episode list that only Xtream playlists fill, so it could not be played.
 #EXTINF:-1 tvg-logo="https://archive.org/services/img/Caminandes1LlamaDrama" group-title="Caminandes",Caminandes S01E01 - Llama Drama
-https://archive.org/download/Caminandes1LlamaDrama/01_llama_drama_1080p.mp4#/series/caminandes/1
+https://archive.org/download/Caminandes1LlamaDrama/01_llama_drama_1080p.mp4
 #EXTINF:-1 tvg-logo="https://archive.org/services/img/Caminandes2GranDillama" group-title="Caminandes",Caminandes S01E02 - Gran Dillama
-https://archive.org/download/Caminandes2GranDillama/02_gran_dillama_1080p.mp4#/series/caminandes/2
+https://archive.org/download/Caminandes2GranDillama/02_gran_dillama_1080p.mp4
 #EXTINF:-1 tvg-logo="https://archive.org/services/img/CaminandesLlamigos" group-title="Caminandes",Caminandes S01E03 - Llamigos
-https://archive.org/download/CaminandesLlamigos/Caminandes_%20Llamigos-1080p.mp4#/series/caminandes/3
+https://archive.org/download/CaminandesLlamigos/Caminandes_%20Llamigos-1080p.mp4
