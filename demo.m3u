@@ -1,0 +1,29 @@
+#EXTM3U
+# Juliet demo playlist. Every video is an open movie under a Creative Commons
+# Attribution license, played from its public source. Credits and licenses:
+# https://teoria.github.io/juliet-site/demo/
+#
+# Live TV: HLS streams.
+#EXTINF:-1 tvg-id="bbb" tvg-logo="https://archive.org/services/img/BigBuckBunny_124" group-title="Demo Channels",Big Buck Bunny TV
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="tos" tvg-logo="https://archive.org/services/img/Tears-of-Steel" group-title="Demo Channels",Tears of Steel TV
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+#
+# Movies: MP4 files.
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/BigBuckBunny_124" group-title="Blender Open Movies",Big Buck Bunny (2008)
+https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/ElephantsDream" group-title="Blender Open Movies",Elephants Dream (2006)
+https://archive.org/download/ElephantsDream/ed_hd.mp4
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/Sintel" group-title="Blender Open Movies",Sintel (2010)
+https://archive.org/download/Sintel/sintel-2048-stereo.mp4
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/Tears-of-Steel" group-title="Blender Open Movies",Tears of Steel (2012)
+https://archive.org/download/Tears-of-Steel/tears_of_steel_720p.mp4
+#
+# Series: Juliet files an entry under Series when its URL has "/series/"; the #/series/
+# fragment says so without changing the file that is downloaded.
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/Caminandes1LlamaDrama" group-title="Caminandes",Caminandes S01E01 - Llama Drama
+https://archive.org/download/Caminandes1LlamaDrama/01_llama_drama_1080p.mp4#/series/caminandes/1
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/Caminandes2GranDillama" group-title="Caminandes",Caminandes S01E02 - Gran Dillama
+https://archive.org/download/Caminandes2GranDillama/02_gran_dillama_1080p.mp4#/series/caminandes/2
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/CaminandesLlamigos" group-title="Caminandes",Caminandes S01E03 - Llamigos
+https://archive.org/download/CaminandesLlamigos/Caminandes_%20Llamigos-1080p.mp4#/series/caminandes/3
