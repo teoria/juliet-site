@@ -1,5 +1,5 @@
 #EXTM3U
-# Juliet demo playlist. Every video is an open movie under a Creative Commons
+# Juliet demo playlist (M3U, served as .txt so it reaches the app unchanged). Every video is an open movie under a Creative Commons
 # Attribution license, played from its public source. Credits and licenses:
 # https://teoria.github.io/juliet-site/demo/
 #
